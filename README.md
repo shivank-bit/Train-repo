@@ -5,6 +5,7 @@ A Spring Boot REST API for managing train and station schedules. This project al
 This repository is organized into two main parts:
 
 /backend: The Java Spring Boot REST API.
+
 /frontend: A simple UI (as mentioned in my resume ) to demonstrate the backend functionality.
 
 ✨ Features
