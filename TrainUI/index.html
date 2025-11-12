@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Train Finder — Beautiful UI</title>
+  <link r<!el="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>Train Finder</h1>
+      <p class="subtitle">Search trains between station codes (e.g. NDLS → CST)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-card">
+      <div class="inputs">
+        <div class="field">
+          <label for="source">Source (station code)</label>
+          <input id="source" placeholder="e.g. NDLS" maxlength="5">
+        </div>
+        <div class="field">
+          <label for="destination">Destination (station code)</label>
+          <input id="destination" placeholder="e.g. CST" maxlength="5">
+        </div>
+        <div class="actions">
+          <button id="searchBtn" class="btn">Find Trains</button>
+          <button id="resetBtn" class="btn ghost">Reset</button>
+        </div>
+      </div>
+      <div id="status" class="status">Enter source &amp; destination and click <strong>Find Trains</strong>.</div>
+    </section>
+
+    <section id="results" class="results-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>Local demo — calls <code>/trains?sourceCode=&amp;destinationCode=</code></small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
